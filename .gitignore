@@ -1,0 +1,12 @@
+build/
+build-desktop/
+dist/
+deps-build/
+deps-prefix/
+*.ipk
+*.o
+*.a
+*.so
+*.so.*
+.DS_Store
+Thumbs.db
